@@ -1,0 +1,37 @@
+{
+  "id": "prompt-guard",
+  "name": "Prompt Guard",
+  "description": "Native integration with Prompt Guard service. Blocks risky incoming messages (prompt injection, jailbreak) before they reach the agent.",
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "url": {
+        "type": "string",
+        "default": "http://prompt-guard:8080"
+      },
+      "blockReply": {
+        "type": "string",
+        "default": "Hele sorry, riziko nedělám."
+      },
+      "timeoutMs": {
+        "type": "number",
+        "default": 5000
+      }
+    }
+  },
+  "uiHints": {
+    "url": {
+      "label": "Prompt Guard URL",
+      "help": "Base URL of the Prompt Guard /scan endpoint (default: http://prompt-guard:8080)"
+    },
+    "blockReply": {
+      "label": "Block Reply",
+      "help": "Message sent to user when their message is blocked"
+    },
+    "timeoutMs": {
+      "label": "Timeout (ms)",
+      "help": "Request timeout for Prompt Guard API"
+    }
+  }
+}

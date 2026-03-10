@@ -1,0 +1,10 @@
+{
+  "name": "@openclaw/prompt-guard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "OpenClaw Prompt Guard plugin - blocks risky messages before agent",
+  "type": "module",
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  }
+}
